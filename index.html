@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>午后脑雾指数计算器 | 礼拜天研究所</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?b78d18854cf101324f1375e5433c0c2d";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+</head><body>
+    <div class="calculator-container">
+        <header>
+            <h1>脑雾指数测算系统</h1>
+            <p>礼拜天研究所 // 生理机能评估面板</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <div class="input-group">
+                    <label for="carbs">碳水化合物 (克) - 米饭/面/面包</label>
+                    <input type="number" id="carbs" placeholder="例如: 100" min="0">
+                </div>
+                
+                <div class="input-group">
+                    <label for="protein">蛋白质 (克) - 肉/蛋/奶/豆制品</label>
+                    <input type="number" id="protein" placeholder="例如: 30" min="0">
+                </div>
+                
+                <div class="input-group">
+                    <label for="fiber">膳食纤维 (克) - 蔬菜/粗粮</label>
+                    <input type="number" id="fiber" placeholder="例如: 10" min="0">
+                </div>
+
+                <button id="calculate-btn">执行生化演算</button>
+            </div>
+
+            <div class="result-section" id="result-section" style="display: none;">
+                <h2>系统反馈</h2>
+                <div class="result-box">
+                    <span class="label">预计脑雾警报级别：</span>
+                    <span id="fog-level" class="value">-</span>
+                </div>
+                <div class="result-box">
+                    <span class="label">战术 SOP 建议：</span>
+                    <p id="tactical-advice" class="advice-text">-</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
